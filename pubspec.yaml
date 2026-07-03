@@ -1,0 +1,9 @@
+name: fodase_http
+description: "Ninguém perguntou"
+
+version: 1.0.0+1
+enviroment:
+  sdk: ^3.12.2
+
+dependencies:
+
